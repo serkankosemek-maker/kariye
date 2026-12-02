@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="384"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="126" y="-115" type="line"/>
+      <point x="247" y="-123" type="line"/>
+      <point x="245" y="-11" type="line"/>
+      <point x="135" y="-9" type="line"/>
+    </contour>
+    <contour>
+      <point x="5" y="-235" type="line"/>
+      <point x="117" y="-248" type="line"/>
+      <point x="124" y="-141" type="line"/>
+      <point x="21" y="-136" type="line"/>
+    </contour>
+  </outline>
+</glyph>

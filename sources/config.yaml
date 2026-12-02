@@ -1,0 +1,5 @@
+sources:
+  - ufo/Kariye-Light.ufo
+  - ufo/Kariye-Regular.ufo
+buildVariable: false
+buildOTF: false

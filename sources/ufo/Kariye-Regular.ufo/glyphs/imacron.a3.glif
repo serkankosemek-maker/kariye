@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron.a3" format="2">
+  <advance width="640"/>
+  <outline>
+    <contour>
+      <point x="-7" y="1040" type="line"/>
+      <point x="107" y="1036" type="line"/>
+      <point x="120" y="1129" type="line"/>
+      <point x="8" y="1151" type="line"/>
+    </contour>
+    <contour>
+      <point x="149" y="1016" type="line"/>
+      <point x="247" y="1034" type="line"/>
+      <point x="249" y="1141" type="line"/>
+      <point x="142" y="1141" type="line"/>
+    </contour>
+    <contour>
+      <point x="277" y="1031" type="line"/>
+      <point x="381" y="1045" type="line"/>
+      <point x="370" y="1144" type="line"/>
+      <point x="277" y="1125" type="line"/>
+    </contour>
+    <contour>
+      <point x="393" y="1047" type="line"/>
+      <point x="498" y="1027" type="line"/>
+      <point x="516" y="1132" type="line"/>
+      <point x="407" y="1144" type="line"/>
+    </contour>
+    <contour>
+      <point x="7" y="784" type="line"/>
+      <point x="111" y="774" type="line"/>
+      <point x="116" y="889" type="line"/>
+      <point x="19" y="888" type="line"/>
+    </contour>
+    <contour>
+      <point x="130" y="786" type="line"/>
+      <point x="237" y="766" type="line"/>
+      <point x="255" y="884" type="line"/>
+      <point x="146" y="896" type="line"/>
+    </contour>
+    <contour>
+      <point x="280" y="772" type="line"/>
+      <point x="394" y="780" type="line"/>
+      <point x="386" y="901" type="line"/>
+      <point x="268" y="889" type="line"/>
+    </contour>
+    <contour>
+      <point x="141" y="638" type="line"/>
+      <point x="255" y="650" type="line"/>
+      <point x="253" y="774" type="line"/>
+      <point x="139" y="761" type="line"/>
+    </contour>
+    <contour>
+      <point x="253" y="659" type="line"/>
+      <point x="367" y="647" type="line"/>
+      <point x="369" y="757" type="line"/>
+      <point x="260" y="780" type="line"/>
+    </contour>
+    <contour>
+      <point x="152" y="529" type="line"/>
+      <point x="256" y="534" type="line"/>
+      <point x="252" y="640" type="line"/>
+      <point x="149" y="632" type="line"/>
+    </contour>
+    <contour>
+      <point x="269" y="529" type="line"/>
+      <point x="368" y="534" type="line"/>
+      <point x="359" y="633" type="line"/>
+      <point x="253" y="625" type="line"/>
+    </contour>
+    <contour>
+      <point x="139" y="391" type="line"/>
+      <point x="249" y="393" type="line"/>
+      <point x="236" y="493" type="line"/>
+      <point x="136" y="500" type="line"/>
+    </contour>
+    <contour>
+      <point x="251" y="392" type="line"/>
+      <point x="373" y="384" type="line"/>
+      <point x="386" y="495" type="line"/>
+      <point x="276" y="514" type="line"/>
+    </contour>
+    <contour>
+      <point x="154" y="244" type="line"/>
+      <point x="261" y="275" type="line"/>
+      <point x="246" y="380" type="line"/>
+      <point x="135" y="359" type="line"/>
+    </contour>
+    <contour>
+      <point x="261" y="268" type="line"/>
+      <point x="368" y="270" type="line"/>
+      <point x="383" y="357" type="line"/>
+      <point x="279" y="384" type="line"/>
+    </contour>
+    <contour>
+      <point x="138" y="136" type="line"/>
+      <point x="252" y="136" type="line"/>
+      <point x="247" y="250" type="line"/>
+      <point x="137" y="242" type="line"/>
+    </contour>
+    <contour>
+      <point x="259" y="148" type="line"/>
+      <point x="362" y="149" type="line"/>
+      <point x="364" y="258" type="line"/>
+      <point x="267" y="254" type="line"/>
+    </contour>
+    <contour>
+      <point x="127" y="15" type="line"/>
+      <point x="241" y="-9" type="line"/>
+      <point x="254" y="103" type="line"/>
+      <point x="143" y="110" type="line"/>
+    </contour>
+    <contour>
+      <point x="266" y="15" type="line"/>
+      <point x="380" y="8" type="line"/>
+      <point x="369" y="132" type="line"/>
+      <point x="265" y="121" type="line"/>
+    </contour>
+  </outline>
+</glyph>

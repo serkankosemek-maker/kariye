@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar.a3" format="2">
+  <advance width="768"/>
+  <outline>
+    <contour>
+      <point x="3" y="1164" type="line"/>
+      <point x="114" y="1165" type="line"/>
+      <point x="105" y="1270" type="line"/>
+      <point x="1" y="1277" type="line"/>
+    </contour>
+    <contour>
+      <point x="139" y="1173" type="line"/>
+      <point x="254" y="1170" type="line"/>
+      <point x="242" y="1284" type="line"/>
+      <point x="153" y="1267" type="line"/>
+    </contour>
+    <contour>
+      <point x="269" y="1158" type="line"/>
+      <point x="367" y="1145" type="line"/>
+      <point x="383" y="1248" type="line"/>
+      <point x="274" y="1271" type="line"/>
+    </contour>
+    <contour>
+      <point x="386" y="1168" type="line"/>
+      <point x="482" y="1158" type="line"/>
+      <point x="499" y="1262" type="line"/>
+      <point x="406" y="1268" type="line"/>
+    </contour>
+    <contour>
+      <point x="511" y="1175" type="line"/>
+      <point x="613" y="1161" type="line"/>
+      <point x="629" y="1269" type="line"/>
+      <point x="512" y="1284" type="line"/>
+    </contour>
+    <contour>
+      <point x="262" y="1035" type="line"/>
+      <point x="369" y="1030" type="line"/>
+      <point x="371" y="1137" type="line"/>
+      <point x="271" y="1133" type="line"/>
+    </contour>
+    <contour>
+      <point x="255" y="899" type="line"/>
+      <point x="362" y="900" type="line"/>
+      <point x="369" y="1011" type="line"/>
+      <point x="271" y="1005" type="line"/>
+    </contour>
+    <contour>
+      <point x="260" y="791" type="line"/>
+      <point x="362" y="781" type="line"/>
+      <point x="372" y="891" type="line"/>
+      <point x="277" y="900" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="655" type="line"/>
+      <point x="235" y="654" type="line"/>
+      <point x="234" y="759" type="line"/>
+      <point x="118" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="258" y="644" type="line"/>
+      <point x="372" y="658" type="line"/>
+      <point x="364" y="762" type="line"/>
+      <point x="250" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="387" y="660" type="line"/>
+      <point x="501" y="655" type="line"/>
+      <point x="501" y="762" type="line"/>
+      <point x="387" y="770" type="line"/>
+    </contour>
+    <contour>
+      <point x="274" y="520" type="line"/>
+      <point x="379" y="537" type="line"/>
+      <point x="374" y="630" type="line"/>
+      <point x="268" y="635" type="line"/>
+    </contour>
+    <contour>
+      <point x="260" y="411" type="line"/>
+      <point x="364" y="374" type="line"/>
+      <point x="388" y="492" type="line"/>
+      <point x="291" y="514" type="line"/>
+    </contour>
+    <contour>
+      <point x="267" y="270" type="line"/>
+      <point x="360" y="266" type="line"/>
+      <point x="369" y="357" type="line"/>
+      <point x="259" y="367" type="line"/>
+    </contour>
+    <contour>
+      <point x="258" y="132" type="line"/>
+      <point x="357" y="128" type="line"/>
+      <point x="368" y="238" type="line"/>
+      <point x="258" y="233" type="line"/>
+    </contour>
+    <contour>
+      <point x="257" y="9" type="line"/>
+      <point x="375" y="-3" type="line"/>
+      <point x="381" y="103" type="line"/>
+      <point x="264" y="114" type="line"/>
+    </contour>
+  </outline>
+</glyph>

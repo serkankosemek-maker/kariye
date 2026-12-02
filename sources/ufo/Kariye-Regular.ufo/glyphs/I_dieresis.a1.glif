@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresis.a1" format="2">
+  <advance width="768"/>
+  <outline>
+    <contour>
+      <point x="8" y="1429" type="line"/>
+      <point x="113" y="1423" type="line"/>
+      <point x="108" y="1526" type="line"/>
+      <point x="18" y="1523" type="line"/>
+    </contour>
+    <contour>
+      <point x="160" y="1404" type="line"/>
+      <point x="267" y="1423" type="line"/>
+      <point x="233" y="1523" type="line"/>
+      <point x="129" y="1513" type="line"/>
+    </contour>
+    <contour>
+      <point x="394" y="1412" type="line"/>
+      <point x="498" y="1434" type="line"/>
+      <point x="502" y="1529" type="line"/>
+      <point x="379" y="1525" type="line"/>
+    </contour>
+    <contour>
+      <point x="508" y="1430" type="line"/>
+      <point x="606" y="1401" type="line"/>
+      <point x="632" y="1507" type="line"/>
+      <point x="538" y="1514" type="line"/>
+    </contour>
+    <contour>
+      <point x="9" y="1155" type="line"/>
+      <point x="116" y="1152" type="line"/>
+      <point x="133" y="1254" type="line"/>
+      <point x="25" y="1277" type="line"/>
+    </contour>
+    <contour>
+      <point x="144" y="1163" type="line"/>
+      <point x="239" y="1170" type="line"/>
+      <point x="245" y="1280" type="line"/>
+      <point x="141" y="1272" type="line"/>
+    </contour>
+    <contour>
+      <point x="271" y="1162" type="line"/>
+      <point x="366" y="1158" type="line"/>
+      <point x="374" y="1266" type="line"/>
+      <point x="258" y="1264" type="line"/>
+    </contour>
+    <contour>
+      <point x="397" y="1165" type="line"/>
+      <point x="496" y="1169" type="line"/>
+      <point x="503" y="1260" type="line"/>
+      <point x="396" y="1270" type="line"/>
+    </contour>
+    <contour>
+      <point x="130" y="1030" type="line"/>
+      <point x="252" y="1040" type="line"/>
+      <point x="246" y="1146" type="line"/>
+      <point x="145" y="1138" type="line"/>
+    </contour>
+    <contour>
+      <point x="260" y="1040" type="line"/>
+      <point x="382" y="1028" type="line"/>
+      <point x="391" y="1133" type="line"/>
+      <point x="272" y="1139" type="line"/>
+    </contour>
+    <contour>
+      <point x="140" y="917" type="line"/>
+      <point x="245" y="907" type="line"/>
+      <point x="254" y="1007" type="line"/>
+      <point x="152" y="1032" type="line"/>
+    </contour>
+    <contour>
+      <point x="276" y="906" type="line"/>
+      <point x="376" y="901" type="line"/>
+      <point x="386" y="996" type="line"/>
+      <point x="277" y="1012" type="line"/>
+    </contour>
+    <contour>
+      <point x="142" y="766" type="line"/>
+      <point x="245" y="790" type="line"/>
+      <point x="235" y="899" type="line"/>
+      <point x="119" y="887" type="line"/>
+    </contour>
+    <contour>
+      <point x="280" y="786" type="line"/>
+      <point x="388" y="774" type="line"/>
+      <point x="381" y="878" type="line"/>
+      <point x="282" y="876" type="line"/>
+    </contour>
+    <contour>
+      <point x="142" y="651" type="line"/>
+      <point x="250" y="666" type="line"/>
+      <point x="242" y="782" type="line"/>
+      <point x="127" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="272" y="655" type="line"/>
+      <point x="370" y="636" type="line"/>
+      <point x="390" y="746" type="line"/>
+      <point x="277" y="758" type="line"/>
+    </contour>
+    <contour>
+      <point x="153" y="518" type="line"/>
+      <point x="245" y="515" type="line"/>
+      <point x="240" y="634" type="line"/>
+      <point x="144" y="624" type="line"/>
+    </contour>
+    <contour>
+      <point x="279" y="520" type="line"/>
+      <point x="376" y="523" type="line"/>
+      <point x="377" y="632" type="line"/>
+      <point x="266" y="630" type="line"/>
+    </contour>
+    <contour>
+      <point x="136" y="404" type="line"/>
+      <point x="253" y="397" type="line"/>
+      <point x="259" y="507" type="line"/>
+      <point x="151" y="510" type="line"/>
+    </contour>
+    <contour>
+      <point x="253" y="413" type="line"/>
+      <point x="360" y="400" type="line"/>
+      <point x="376" y="500" type="line"/>
+      <point x="270" y="509" type="line"/>
+    </contour>
+    <contour>
+      <point x="146" y="267" type="line"/>
+      <point x="258" y="276" type="line"/>
+      <point x="246" y="392" type="line"/>
+      <point x="144" y="380" type="line"/>
+    </contour>
+    <contour>
+      <point x="278" y="242" type="line"/>
+      <point x="382" y="269" type="line"/>
+      <point x="353" y="371" type="line"/>
+      <point x="248" y="355" type="line"/>
+    </contour>
+    <contour>
+      <point x="142" y="150" type="line"/>
+      <point x="243" y="141" type="line"/>
+      <point x="247" y="249" type="line"/>
+      <point x="152" y="242" type="line"/>
+    </contour>
+    <contour>
+      <point x="276" y="140" type="line"/>
+      <point x="376" y="151" type="line"/>
+      <point x="358" y="257" type="line"/>
+      <point x="259" y="243" type="line"/>
+    </contour>
+    <contour>
+      <point x="25" y="13" type="line"/>
+      <point x="120" y="18" type="line"/>
+      <point x="122" y="112" type="line"/>
+      <point x="14" y="112" type="line"/>
+    </contour>
+    <contour>
+      <point x="148" y="16" type="line"/>
+      <point x="244" y="12" type="line"/>
+      <point x="239" y="138" type="line"/>
+      <point x="135" y="119" type="line"/>
+    </contour>
+    <contour>
+      <point x="272" y="14" type="line"/>
+      <point x="364" y="10" type="line"/>
+      <point x="380" y="102" type="line"/>
+      <point x="281" y="117" type="line"/>
+    </contour>
+    <contour>
+      <point x="380" y="19" type="line"/>
+      <point x="506" y="6" type="line"/>
+      <point x="505" y="122" type="line"/>
+      <point x="389" y="136" type="line"/>
+    </contour>
+  </outline>
+</glyph>

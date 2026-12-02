@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessi.a3" format="2">
+  <advance width="384"/>
+  <outline>
+    <contour>
+      <point x="22" y="770" type="line"/>
+      <point x="108" y="778" type="line"/>
+      <point x="117" y="876" type="line"/>
+      <point x="11" y="873" type="line"/>
+    </contour>
+    <contour>
+      <point x="141" y="775" type="line"/>
+      <point x="243" y="781" type="line"/>
+      <point x="233" y="884" type="line"/>
+      <point x="135" y="880" type="line"/>
+    </contour>
+    <contour>
+      <point x="135" y="649" type="line"/>
+      <point x="249" y="653" type="line"/>
+      <point x="244" y="761" type="line"/>
+      <point x="142" y="771" type="line"/>
+    </contour>
+    <contour>
+      <point x="118" y="523" type="line"/>
+      <point x="239" y="514" type="line"/>
+      <point x="259" y="629" type="line"/>
+      <point x="142" y="634" type="line"/>
+    </contour>
+    <contour>
+      <point x="132" y="396" type="line"/>
+      <point x="248" y="382" type="line"/>
+      <point x="247" y="491" type="line"/>
+      <point x="138" y="505" type="line"/>
+    </contour>
+    <contour>
+      <point x="126" y="278" type="line"/>
+      <point x="249" y="267" type="line"/>
+      <point x="253" y="369" type="line"/>
+      <point x="146" y="388" type="line"/>
+    </contour>
+    <contour>
+      <point x="153" y="151" type="line"/>
+      <point x="249" y="139" type="line"/>
+      <point x="256" y="246" type="line"/>
+      <point x="148" y="250" type="line"/>
+    </contour>
+    <contour>
+      <point x="145" y="25" type="line"/>
+      <point x="251" y="17" type="line"/>
+      <point x="249" y="119" type="line"/>
+      <point x="135" y="117" type="line"/>
+    </contour>
+  </outline>
+</glyph>
